@@ -1,3 +1,6 @@
+### Rosmo Goals
+
+
 https://curriculum.openhardware.space/articles/01-welcome-to-ohm/
 
 ### Why would you like to open your project?
